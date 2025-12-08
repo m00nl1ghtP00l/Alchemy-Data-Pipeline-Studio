@@ -8,41 +8,47 @@ A modern web application for building and managing data pipelines that transform
 ![Dashboard - Overview and Statistics](images/experience-1.png)
 *Real-time dashboard showing active pipelines, data processed metrics, and recent activity feed*
 
-### Pipeline Management
-![Pipelines - List View](images/experience-2.png)
-*Pipeline management interface with expandable cards showing source, destination, and status*
-
-![Pipeline Details](images/experience-3.png)
-*Detailed pipeline view with configuration, transformation rules, and performance metrics*
-
 ### Pipeline Creation Wizard
-![Pipeline Creation - Step 1: Name & Source Selection](images/experience-4.png)
-*Step 1 of the pipeline creation wizard: naming and selecting data source*
+![Pipeline creation - Step 1](images/experience-2.png)
+*Step 1 of Pipeline management showing source, destination, and status*
 
-![Pipeline Creation - Step 2: Source Configuration](images/experience-5.png)
-*Step 2: Configuring connection details for new data sources*
+![Pipeline Creation - Step 2](images/experience-3.png)
+*Step 2 - enter an example data record*
 
-![Pipeline Creation - Step 3: Record Schema Detection](images/experience-6.png)
-*Step 3: Schema detection from example JSON records*
+![Pipeline Creation - Step 3: Name & Source Selection](images/experience-4.png)
+*Step 3 - automatically detect schema, user compares actual with expected*
 
-![Pipeline Creation - Step 4: Schema Configuration](images/experience-7.png)
+![Pipeline Creation - Step 4: schema configuration ](images/experience-5.png)
 *Step 4: Configuring ClickHouse table settings (engine, ORDER BY, PARTITION BY)*
 
-![Pipeline Creation - Step 5: Transformer Function](images/experience-8.png)
+![Pipeline Creation - Step 5: Transformer Function](images/experience-6.png)
 *Step 5: Defining JSONPath transformations with PII masking capabilities*
 
-![Pipeline Creation - Step 6: Batching Configuration](images/experience-9.png)
+![Pipeline Creation - Step 6: Batching Configuration](images/experience-7.png)
 *Step 6: Configuring batch intervals for optimal write performance*
 
 ### Data Sources & Query Editor
-![Data Sources Management](images/experience-10.png)
+
+![Pipeline Creation - data sources](images/experience-8.png)
+*Read existing data sources and configure new data sources*
+
+![Pipeline Creation - data sources](images/experience-8a.png)
 *Data sources page showing connected Kafka streams and storage buckets*
 
-![Query Editor](images/experience-11.png)
-*SQL query editor with interactive table schema browser and query results*
+![Pipeline Creation - data sources](images/experience-8b.png)
+*Configure credentials*
+
+![Pipeline Creation - Configure Pipeline](images/experience-9.png)
+*Connect source and destination*
+
+![Query editor](images/experience-10.png)
+*Query your data - expose ClickHouse schema to show details like primary key, partitions, and order by*
+
+![Monitoring](images/experience-11.png)
+*Monitor your pipeline*
 
 ## Tech Stack
-
+- **created by Magic patterns**
 - **Frontend**: React 18 with TypeScript
 - **Build Tool**: Vite
 - **Styling**: Tailwind CSS
@@ -128,19 +134,6 @@ The pipeline creation wizard guides users through a comprehensive setup process:
    ```bash
    npm run preview
    ```
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── layout/          # Sidebar, PageHeader
-│   ├── modals/          # ConnectSourceModal, NewPipelineModal
-│   └── ui/              # Reusable UI components (Button, Card, Badge, etc.)
-├── pages/               # Main application pages
-├── hooks/               # Custom React hooks
-└── App.tsx              # Main application component
-```
 
 ## License
 
